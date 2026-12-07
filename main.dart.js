@@ -33241,12 +33241,12 @@ AV(a,b){var s=0,r=B.O(t.H),q,p=2,o=[],n,m,l,k,j,i,h,g
 var $async$AV=B.P(function(c,d){if(c===1){o.push(d)
 s=p}for(;;)switch(s){case 0:l=a.ar(t.Pu).f
 k=t.N
-j=B.V(u.A,B.a6(["l","https://formul11.github.io/tasacarro/"],k,t.X))
+j=B.V(u.A,B.a6(["l","https://formul11.github.io/TasaCarro/"],k,t.X))
 i=null
 h=!1
 switch(b){case"whatsapp":i=B.aGB("https","wa.me","/",B.a6(["text",j],k,t.z))
 break
-case"facebook":i=B.aGB("https","www.facebook.com","/sharer/sharer.php",B.a6(["u","https://formul11.github.io/tasacarro/"],k,t.z))
+case"facebook":i=B.aGB("https","www.facebook.com","/sharer/sharer.php",B.a6(["u","https://formul11.github.io/TasaCarro/"],k,t.z))
 break
 case"instagram":i=B.aGB("https","www.instagram.com","/",null)
 h=!0
