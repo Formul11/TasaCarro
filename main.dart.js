@@ -118452,7 +118452,7 @@ q=B.fh(q," \u20ac"," km")
 s=B.aA(B.V("Kilom\xe8tres moyens par an : {km} km",B.a6(["km",B.fh(q," km","")],s,t.X)),n,n,n,n,n,n)
 q=A.m.ag($.AT,8000,3e4)
 p=B.df($.AT)
-return B.UP(m,B.aL_(B.b([k,l,o.uw(j,A.Wo,B.b([s,B.aSY(22,B.fh(p," \u20ac"," km"),3e4,8000,B.bcR(),new B.aBS(o),q),B.aA(B.V(u.X,A.G),n,n,n,A.jJ,n,n)],r)),o.uw(B.V("Historique",A.G),A.Wf,B.b([B.aLf(A.WB,B.aA(B.V("Effacer tout l'historique",A.G),n,n,n,n,n,n),o.gajV(),n)],r)),o.uw(B.V("Partager mon appli",A.G),A.ll,B.b([B.aA(B.V(u.W,A.G),n,n,n,A.jJ,n,n),A.Og,A.b5g],r)),o.uw(B.V("\xc0 propos",A.G),A.Wg,B.b([B.aA(B.V(u.Q,A.G),n,n,n,n,n,n),A.Oi,B.aA("\xa9 2026 Eric Acker \u2014 "+B.V("Tous droits r\xe9serv\xe9s.",A.G),n,n,n,A.b2E,n,n)],r))],r),A.UK),n)}}
+return B.UP(m,B.aL_(B.b([k,l,o.uw(j,A.Wo,B.b([s,B.aSY(22,B.fh(p," \u20ac"," km"),3e4,8000,B.bcR(),new B.aBS(o),q),B.aA(B.V(u.X,A.G),n,n,n,A.jJ,n,n)],r)),o.uw(B.V("Historique",A.G),A.Wf,B.b([B.aLf(A.WB,B.aA(B.V("Effacer tout l'historique",A.G),n,n,n,n,n,n),o.gajV(),n)],r)),o.uw(B.V("Partager mon appli",A.G),A.ll,B.b([B.aA(B.V(u.W,A.G),n,n,n,A.jJ,n,n),A.Og,A.b5g],r)),o.uw(B.V("\xc0 propos",A.G),A.Wg,B.b([B.aA(B.V(u.Q,A.G),n,n,n,n,n,n),A.Oi,B.aA("TasaCarro \xa9 2026 by Eric Acker \u2014 "+B.V("Tous droits r\xe9serv\xe9s.",A.G),n,n,n,A.b2E,n,n)],r))],r),A.UK),n)}}
 B.aBO.prototype={
 $1(a){var s=null,r=B.aA(B.V("Effacer tout l'historique ?",A.G),s,s,s,s,s,s),q=B.aA(B.V(u.g,A.G),s,s,s,s,s,s)
 return B.a6R(B.b([B.yU(!1,B.aA(B.V("Annuler",A.G),s,s,s,s,s,s),s,s,!0,s,new B.aBM(a),s,s),B.acj(B.aA(B.V("Effacer",A.G),s,s,s,s,s,s),new B.aBN(a))],t.D),q,s,r)},
@@ -118894,7 +118894,7 @@ s.toString
 return A.o.iu(q.cx.cx,s)+1===1?new B.fQ(r,r,r):new B.n1(A.UL,B.ek("TasaCarro \u2014 "+this.a.c,this.b,r,r))},
 $S:647}
 B.aIh.prototype={
-$1(a){var s,r=null,q=B.Qp(B.ek(B.V(u.P,A.G)+"\nTasaCarro \xa9 2026 Eric Acker \u2014 "+B.V("Tous droits r\xe9serv\xe9s.",A.G),B.i5(r,A.td,r,r,r,r,r,r,r,A.c5,r,r,7.5,r,r,r,!0,r,r,r,r),r,r)),p=a.d.d
+$1(a){var s,r=null,q=B.Qp(B.ek(B.V(u.P,A.G)+"\nTasaCarro \xa9 2026 by Eric Acker \u2014 "+B.V("Tous droits r\xe9serv\xe9s.",A.G),B.i5(r,A.td,r,r,r,r,r,r,r,A.c5,r,r,7.5,r,r,r,!0,r,r,r,r),r,r)),p=a.d.d
 p===$&&B.a()
 s=a.a
 s.toString
@@ -129951,7 +129951,7 @@ A.b3r=new B.t(!0,A.O,null,".AppleSystemUIFont",null,null,null,null,null,null,nul
 A.b0A=new B.t(!0,A.O,null,".AppleSystemUIFont",null,null,null,null,null,null,null,null,null,null,null,null,null,A.J,null,null,null,"blackRedwoodCity labelSmall",null,null,null,null)
 A.b4z=new B.eE(A.b2l,A.b1h,A.b2m,A.b2O,A.b0Z,A.b16,A.b1A,A.b2J,A.b1M,A.b39,A.b0t,A.b0L,A.b36,A.b3r,A.b0A)
 A.b2k=new B.t(!0,A.ct,null,null,null,null,10,null,null,0.5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.b4A=new B.yS("\xa9 2026 Eric Acker",null,A.b2k,null,null,null,null,null,null)
+A.b4A=new B.yS("TasaCarro \xa9 2026 by Eric Acker",null,A.b2k,null,null,null,null,null,null)
 A.b9k=new B.asw(0,"system")
 A.aTC=new B.i(0.056,0.024)
 A.aTS=new B.i(0.108,0.3085)
